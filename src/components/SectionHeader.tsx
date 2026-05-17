@@ -20,7 +20,7 @@ export function SectionHeader({
       }
     >
       <p className="font-mono text-xs uppercase tracking-[0.2em] text-accent-cyan/80">
-        <span className="mr-2 text-slate-500">//</span>
+        <span className="mr-2 text-slate-500">{"//"}</span>
         {eyebrow}
       </p>
       <h2 className="mt-3 text-3xl font-semibold tracking-tight text-slate-100 sm:text-4xl">
