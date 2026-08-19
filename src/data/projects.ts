@@ -15,10 +15,30 @@ export type Project = {
   highlights: string[];
   repo?: string;
   demo?: string;
+  article?: string;
   featured?: boolean;
 };
 
 export const projects: Project[] = [
+  {
+    slug: "ai-redteam-harness",
+    title: "AI Red-Teaming Harness (redteam-harness)",
+    tagline:
+      "Automated adversarial testing framework for prompt injection against tool-using LLM agents.",
+    description:
+      "A personal red-teaming project targeting prompt injection — OWASP's #1 risk for LLM apps. An attacker LLM automatically searches for working injections; a hand-crafted attempt failed 8/8 times, but the automated search found a variant succeeding 5/8. One defensive prompt line then held it at 0%, even against an adaptive attacker, independently confirmed on AgentDojo.",
+    category: "AI Security",
+    stack: ["Python", "LLM agents", "Prompt Injection", "Groq", "AgentDojo"],
+    highlights: [
+      "Automated attacker search — tree search + genetic crossover breeding of high-fitness attack candidates, not a static payload list.",
+      "Defense validated against an adaptive attacker with full knowledge of the defense, not just a naive one.",
+      "Cross-validated on AgentDojo, an independent benchmark with its own pass/fail ground truth.",
+    ],
+    repo: "https://github.com/BouaradaHoussem/redteam-harness",
+    article:
+      "https://medium.com/@houssembouarada04/i-built-an-ai-that-attacks-other-ais-heres-what-it-found-ef781639b1e0",
+    featured: true,
+  },
   {
     slug: "xbo3-ai-pentest-agent",
     title: "XBO3 — AI Pentest Agent",
@@ -42,6 +62,8 @@ export const projects: Project[] = [
       "Real-time SSE-driven scan progress and natural-language command interface.",
     ],
     repo: "https://github.com/BouaradaHoussem/AI-pentest-agent",
+    article:
+      "https://medium.com/@houssembouarada04/why-ai-assisted-web-pentesting-must-be-methodology-aware-scope-safe-and-graph-driven-2d46309e1225",
     featured: true,
   },
   {

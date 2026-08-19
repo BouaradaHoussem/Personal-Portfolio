@@ -141,6 +141,17 @@ export function Projects() {
                         <ArrowUpRight className="h-3.5 w-3.5 opacity-60" />
                       </a>
                     ) : null}
+                    {project.article ? (
+                      <a
+                        href={project.article}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 text-sm text-slate-300 transition-colors hover:text-accent-cyan"
+                      >
+                        Article
+                        <ArrowUpRight className="h-3.5 w-3.5 opacity-60" />
+                      </a>
+                    ) : null}
                   </footer>
                 </article>
               </motion.li>

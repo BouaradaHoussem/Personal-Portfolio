@@ -7,9 +7,49 @@ export type Experience = {
   summary: string;
   highlights: string[];
   stack: string[];
+  repo?: string;
 };
 
 export const experience: Experience[] = [
+  {
+    company: "Sopra HR Software",
+    role: "Cybersecurity Intern — AI-Assisted Penetration Testing",
+    period: "Jun 2026 — Aug 2026",
+    location: "Tunis, Tunisia",
+    mode: "On-site",
+    summary:
+      "Built h-ploit, an autonomous multi-agent penetration testing framework chaining 14 specialized LangGraph agents over 9 MCP servers wrapping real offensive tools (nmap, httpx, katana, ffuf, dalfox, sqlmap, nuclei, amass, subfinder, hydra). LLM-driven prioritization and finding triage with deterministic fallbacks, validated with real, re-exploited findings against DVWA and Metasploitable2.",
+    highlights: [
+      "14-agent pipeline covering recon through exploitation validation and OWASP-mapped reporting.",
+      "Every finding auto re-exploited into concrete evidence + copy-paste curl PoCs, cutting false positives.",
+      "Built-in bug-bounty mode: WAF/CDN-aware fuzzing, CDN-edge filtering, LLM target selection.",
+    ],
+    stack: [
+      "Python",
+      "LangGraph",
+      "MCP",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "Groq LLM",
+    ],
+    repo: "https://github.com/BouaradaHoussem/h-ploit",
+  },
+  {
+    company: "Wisec",
+    role: "Pro-bono Security Audit",
+    period: "May 2026",
+    location: "Remote",
+    mode: "Remote",
+    summary:
+      "Wisec, a French DevSecOps/supply-chain-security startup, had no budget for a professional pentest roughly three months before their first client launch. Arranged a mutual exchange: audited their infrastructure pre-launch in return for hands-on experience on a real production environment — all findings were fixed before their first client and are still in production today.",
+    highlights: [
+      "Critical SSRF vulnerability — identified and remediated pre-launch.",
+      "JWT vulnerability in the authentication flow — fixed before go-live.",
+      "Business logic flaw — surfaced and patched ahead of the first client.",
+    ],
+    stack: ["Web", "Infra"],
+  },
   {
     company: "EY (Ernst & Young)",
     role: "Cybersecurity Intern — Reconnaissance Pipeline",

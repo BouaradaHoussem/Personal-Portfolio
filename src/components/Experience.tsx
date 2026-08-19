@@ -1,4 +1,4 @@
-import { Briefcase, MapPin } from "lucide-react";
+import { ArrowUpRight, Briefcase, Github, MapPin } from "lucide-react";
 import { experience } from "@/data/experience";
 import { FadeIn } from "./FadeIn";
 import { SectionHeader } from "./SectionHeader";
@@ -10,7 +10,7 @@ export function Experience() {
         <SectionHeader
           eyebrow="Experience"
           title="Where I've put the theory to work."
-          description="Two internships so far — both offensive-security focused, both shipped tooling that's still used by the teams I worked with."
+          description="Three internships and a pro-bono audit so far — all offensive-security focused, all shipped tooling or fixes still in use by the teams I worked with."
         />
 
         <ol className="relative mt-12 space-y-8 border-l border-slate-800/80 pl-6 sm:pl-10">
@@ -65,6 +65,21 @@ export function Experience() {
                       </li>
                     ))}
                   </ul>
+
+                  {item.repo ? (
+                    <footer className="mt-6 flex flex-wrap items-center gap-3 border-t border-slate-800/70 pt-4">
+                      <a
+                        href={item.repo}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 text-sm text-slate-300 transition-colors hover:text-accent-cyan"
+                      >
+                        <Github className="h-4 w-4" />
+                        Source
+                        <ArrowUpRight className="h-3.5 w-3.5 opacity-60" />
+                      </a>
+                    </footer>
+                  ) : null}
                 </article>
               </li>
             </FadeIn>
